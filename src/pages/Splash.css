@@ -1,0 +1,121 @@
+.splash-container {
+  background: radial-gradient(circle at center, #1E3A8A 0%, #0F172A 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+.splash-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, rgba(37, 99, 235, 0) 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.splash-content {
+  z-index: 2;
+  text-align: center;
+  animation: splashEntrance 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.logo-container {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.03) 100%);
+  border-radius: 30px; /* Apple squircle look */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 24px;
+}
+
+.logo-icon {
+  color: white;
+  filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.4));
+  stroke-width: 1.5;
+}
+
+.splash-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.03em;
+  background: linear-gradient(180deg, #FFFFFF 0%, #D1D5DB 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.1));
+}
+
+.splash-tagline {
+  font-size: 13px;
+  font-weight: 400;
+  color: #94A3B8;
+  margin-top: 8px;
+  max-width: 250px;
+  line-height: 1.4;
+}
+
+.loader-container {
+  position: absolute;
+  bottom: 80px;
+  z-index: 2;
+}
+
+.pulse-loader {
+  display: flex;
+  gap: 8px;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  animation: pulseDot 1.4s infinite ease-in-out both;
+}
+
+.pulse-dot:nth-child(2) {
+  animation-delay: 0.2s;
+  background-color: #60A5FA;
+}
+
+.pulse-dot:nth-child(3) {
+  animation-delay: 0.4s;
+  background-color: #93C5FD;
+}
+
+/* Animations */
+@keyframes splashEntrance {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes pulseDot {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1.2); opacity: 1; }
+}
+
+.animate-pulse {
+  animation: pulseLogo 3s ease-in-out infinite;
+}
+
+@keyframes pulseLogo {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}

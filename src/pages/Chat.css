@@ -1,0 +1,230 @@
+/* Chat List Styles */
+.chat-wrapper {
+  background-color: var(--color-background);
+  min-height: 100vh;
+}
+
+.chat-list-header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  border-bottom-left-radius: var(--radius-xl);
+  border-bottom-right-radius: var(--radius-xl);
+}
+
+.safety-toast-mini {
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(37, 99, 235, 0.15);
+}
+
+.chats-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-row-card {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.chat-row-card:active {
+  transform: scale(0.98);
+  background-color: var(--color-background);
+}
+
+.chat-row-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+}
+
+.online-indicator-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-success);
+  border-radius: var(--radius-full);
+  border: 2px solid white;
+}
+
+.chat-row-body {
+  flex: 1;
+  overflow: hidden;
+}
+
+.chat-row-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.chat-row-time {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.chat-row-product-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-top: 1px;
+}
+
+.chat-row-message {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.chat-row-message.unread-active {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.chat-row-badge {
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Chat Detail (iMessage asymmetrically rounded bubble style) */
+.chat-detail-wrapper {
+  background-color: var(--color-background);
+}
+
+.chat-detail-header-premium {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  max-width: 480px;
+  margin: 0 auto;
+  z-index: 95;
+  height: 60px;
+}
+
+.chat-detail-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+}
+
+.chat-sticky-product {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  right: 0;
+  max-width: 480px;
+  margin: 0 auto;
+  z-index: 85;
+  box-shadow: var(--shadow-sm);
+}
+
+.chat-product-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-xs);
+  object-fit: cover;
+}
+
+.chat-scroll-area {
+  margin-top: 116px; /* 60px header + 56px banner */
+  padding-bottom: 100px; /* Space for input */
+}
+
+.chat-bubble-row {
+  display: flex;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.chat-bubble-content {
+  max-width: 75%;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  position: relative;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.02);
+}
+
+.chat-bubble-row.received {
+  justify-content: flex-start;
+}
+
+.chat-bubble-row.received .chat-bubble-content {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 18px 18px 18px 4px;
+}
+
+.chat-bubble-row.sent {
+  justify-content: flex-end;
+}
+
+.chat-bubble-row.sent .chat-bubble-content {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  color: white;
+  border-radius: 18px 18px 4px 18px;
+  box-shadow: var(--shadow-premium);
+}
+
+.bubble-time-label {
+  display: block;
+  font-size: 9px;
+  text-align: right;
+  opacity: 0.65;
+  margin-top: 4px;
+}
+
+.chat-bubble-row.sent .bubble-time-label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chat-input-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 480px;
+  margin: 0 auto;
+  z-index: 90;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.chat-input-box {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 10px 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input-box:focus {
+  border-color: var(--color-primary);
+  background-color: white;
+}

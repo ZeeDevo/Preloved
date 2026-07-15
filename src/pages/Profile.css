@@ -1,0 +1,253 @@
+.profile-wrapper {
+  background-color: var(--color-background);
+  min-height: 100vh;
+}
+
+.profile-header-gradient {
+  background: linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%);
+  position: relative;
+  border-bottom-left-radius: 36px;
+  border-bottom-right-radius: 36px;
+}
+
+.header-radial-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, rgba(37, 99, 235, 0) 70%);
+  pointer-events: none;
+}
+
+.profile-main-meta {
+  position: relative;
+  z-index: 2;
+}
+
+.profile-avatar-large-neo {
+  width: 90px;
+  height: 90px;
+  border-radius: var(--radius-full);
+  border: 4px solid rgba(255, 255, 255, 0.15);
+  box-shadow: var(--shadow-lg);
+}
+
+.verified-badge-large {
+  position: absolute;
+  bottom: 0px;
+  right: 4px;
+  background-color: var(--color-success);
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #1E3A8A;
+}
+
+.profile-display-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.contact-info-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.info-pill {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Neo-banking statistics layout */
+.neo-stats-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  margin-top: -36px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  position: relative;
+  z-index: 10;
+}
+
+.neo-stat-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.neo-stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+}
+
+.neo-stat-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.neo-stat-divider {
+  width: 1px;
+  height: 36px;
+  background-color: var(--color-border);
+}
+
+/* Settings Menu Rows */
+.profile-menu-neo {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.menu-row-neo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.menu-row-neo:last-child {
+  border-bottom: none;
+}
+
+.menu-row-neo:active {
+  background-color: var(--color-background);
+}
+
+.menu-row-icon-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Colors for row indicators */
+.color-txt { background-color: rgba(15, 23, 42, 0.05); color: var(--color-text); }
+.color-pri { background-color: var(--color-primary-light); color: var(--color-primary); }
+.color-dng { background-color: var(--color-danger-light); color: var(--color-danger); }
+.color-suc { background-color: var(--color-success-light); color: var(--color-success); }
+.color-wrn { background-color: var(--color-warning-light); color: var(--color-warning); }
+.color-sec { background-color: rgba(100, 116, 139, 0.08); color: var(--color-text-secondary); }
+
+/* Premium Logout Button */
+.btn-logout-premium {
+  background-color: var(--color-danger-light);
+  color: var(--color-danger);
+  border: 1px solid rgba(239, 68, 68, 0.15);
+  font-weight: 700;
+}
+
+.btn-logout-premium:active {
+  background-color: rgba(239, 68, 68, 0.25);
+  transform: scale(0.98);
+}
+
+/* Subviews (Edit Profile, Favorites) */
+.profile-subview-container {
+  background-color: var(--color-background);
+  min-height: 100vh;
+  position: relative;
+  z-index: 20;
+}
+
+.subview-header {
+  height: 60px;
+}
+
+.edit-avatar-section {
+  position: relative;
+}
+
+.edit-profile-form {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Premium Toast Notification */
+.toast-notification-premium {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  right: 24px;
+  max-width: 432px;
+  margin: 0 auto;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  animation: slideDownToast 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  pointer-events: auto;
+}
+
+.toast-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toast-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.toast-desc {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+@keyframes slideDownToast {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
